@@ -6,6 +6,12 @@
 
 ### Projects
 
+* **[Chroma-Ad-Blocker](https://github.com/Dabrogost/Chroma-Ad-Blocker)**  
+  A modern Manifest V3 ad blocker and proxy router for Chromium browsers.  
+  [![Latest Release](https://img.shields.io/github/v/release/Dabrogost/Chroma-Ad-Blocker?color=1f6feb&logo=github)](https://github.com/Dabrogost/Chroma-Ad-Blocker/releases/latest)
+  [![Downloads](https://img.shields.io/github/downloads/Dabrogost/Chroma-Ad-Blocker/total?color=1f6feb&logo=github)](https://github.com/Dabrogost/Chroma-Ad-Blocker/releases)
+  [![Stars](https://img.shields.io/github/stars/Dabrogost/Chroma-Ad-Blocker?color=1f6feb&logo=github)](https://github.com/Dabrogost/Chroma-Ad-Blocker/stargazers)
+
 * **[InfinityPlus-Patches](https://github.com/Dabrogost/InfinityPlus-Patches)**  
   Updated Infinity+ v8.3.4+ Morphe Patches based on Patcheddit v1.4.0.  
   [![Latest Release](https://img.shields.io/github/v/release/Dabrogost/InfinityPlus-Patches?color=1f6feb&logo=github)](https://github.com/Dabrogost/InfinityPlus-Patches/releases/latest)
@@ -17,12 +23,6 @@
   [![Latest Release](https://img.shields.io/github/v/release/Dabrogost/Twitch-Proxy-Patches?color=1f6feb&logo=github)](https://github.com/Dabrogost/Twitch-Proxy-Patches/releases/latest)
   [![Downloads](https://img.shields.io/github/downloads/Dabrogost/Twitch-Proxy-Patches/total?color=1f6feb&logo=github)](https://github.com/Dabrogost/Twitch-Proxy-Patches/releases)
   [![Stars](https://img.shields.io/github/stars/Dabrogost/Twitch-Proxy-Patches?color=1f6feb&logo=github)](https://github.com/Dabrogost/Twitch-Proxy-Patches/stargazers)
-
-* **[Chroma-Ad-Blocker](https://github.com/Dabrogost/Chroma-Ad-Blocker)**  
-  A modern Manifest V3 ad blocker and proxy router for Chromium browsers.  
-  [![Latest Release](https://img.shields.io/github/v/release/Dabrogost/Chroma-Ad-Blocker?color=1f6feb&logo=github)](https://github.com/Dabrogost/Chroma-Ad-Blocker/releases/latest)
-  [![Downloads](https://img.shields.io/github/downloads/Dabrogost/Chroma-Ad-Blocker/total?color=1f6feb&logo=github)](https://github.com/Dabrogost/Chroma-Ad-Blocker/releases)
-  [![Stars](https://img.shields.io/github/stars/Dabrogost/Chroma-Ad-Blocker?color=1f6feb&logo=github)](https://github.com/Dabrogost/Chroma-Ad-Blocker/stargazers)
   
 * **[Phantom-Proxy](https://github.com/Dabrogost/Phantom-Proxy)**  
   Minimal, zero-build Manifest V3 split-tunnel proxy router for Chromium browsers with YouTube & Twitch Smart-Link routing and WebRTC leak protection.  

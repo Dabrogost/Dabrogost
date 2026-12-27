@@ -8,21 +8,27 @@
 
 * **[Chroma-Ad-Blocker](https://github.com/Dabrogost/Chroma-Ad-Blocker)**  
   A modern Manifest V3 ad blocker and proxy router for Chromium browsers.  
-  [![Latest Release](https://img.shields.io/github/v/release/Dabrogost/Chroma-Ad-Blocker?color=1f6feb&logo=github)](https://github.com/Dabrogost/Chroma-Ad-Blocker/releases/latest)
+
+
+   [![Latest Release](https://img.shields.io/github/v/release/Dabrogost/Chroma-Ad-Blocker?color=1f6feb&logo=github)](https://github.com/Dabrogost/Chroma-Ad-Blocker/releases/latest)
   [![Stars](https://img.shields.io/github/stars/Dabrogost/Chroma-Ad-Blocker?color=1f6feb&logo=github)](https://github.com/Dabrogost/Chroma-Ad-Blocker/stargazers)
   [![Issues](https://img.shields.io/github/issues/Dabrogost/Chroma-Ad-Blocker?color=1f6feb&logo=github)](https://github.com/Dabrogost/Chroma-Ad-Blocker/issues)
   [![Downloads](https://img.shields.io/github/downloads/Dabrogost/Chroma-Ad-Blocker/total?color=1f6feb&logo=github)](https://github.com/Dabrogost/Chroma-Ad-Blocker/releases)
 
 * **[Collector](https://github.com/Dabrogost/Collector)**  
   Manifest V3 Chrome DevTools Protocol (CDP) telemetry collector for ad-block development and reverse engineering, exporting sanitized, AI-navigable capture bundles with Kill Tree and filter generation.  
-  [![Latest Release](https://img.shields.io/github/v/release/Dabrogost/Collector?color=1f6feb&logo=github)](https://github.com/Dabrogost/Collector/releases/latest)
+
+
+   [![Latest Release](https://img.shields.io/github/v/release/Dabrogost/Collector?color=1f6feb&logo=github)](https://github.com/Dabrogost/Collector/releases/latest)
   [![Stars](https://img.shields.io/github/stars/Dabrogost/Collector?color=1f6feb&logo=github)](https://github.com/Dabrogost/Collector/stargazers)
   [![Issues](https://img.shields.io/github/issues/Dabrogost/Collector?color=1f6feb&logo=github)](https://github.com/Dabrogost/Collector/issues)
   [![Downloads](https://img.shields.io/github/downloads/Dabrogost/Collector/total?color=1f6feb&logo=github)](https://github.com/Dabrogost/Collector/releases)
 
 * **[InfinityPlus-Patches](https://github.com/Dabrogost/InfinityPlus-Patches)**  
   Updated Infinity+ v8.3.4+ Morphe Patches based on Patcheddit v1.4.0.  
-  [![Latest Release](https://img.shields.io/github/v/release/Dabrogost/InfinityPlus-Patches?color=1f6feb&logo=github)](https://github.com/Dabrogost/InfinityPlus-Patches/releases/latest)
+
+
+   [![Latest Release](https://img.shields.io/github/v/release/Dabrogost/InfinityPlus-Patches?color=1f6feb&logo=github)](https://github.com/Dabrogost/InfinityPlus-Patches/releases/latest)
   [![Stars](https://img.shields.io/github/stars/Dabrogost/InfinityPlus-Patches?color=1f6feb&logo=github)](https://github.com/Dabrogost/InfinityPlus-Patches/stargazers)
   [![Issues](https://img.shields.io/github/issues/Dabrogost/InfinityPlus-Patches?color=1f6feb&logo=github)](https://github.com/Dabrogost/InfinityPlus-Patches/issues)
   [![Downloads](https://img.shields.io/github/downloads/Dabrogost/InfinityPlus-Patches/total?color=1f6feb&logo=github)](https://github.com/Dabrogost/InfinityPlus-Patches/releases)
@@ -36,18 +42,28 @@
 
 * **[Phantom-Proxy](https://github.com/Dabrogost/Phantom-Proxy)**  
   Minimal, zero-build Manifest V3 split-tunnel proxy router for Chromium browsers with YouTube & Twitch Smart-Link routing and WebRTC leak protection.  
+
   [![Latest Release](https://img.shields.io/github/v/release/Dabrogost/Phantom-Proxy?color=1f6feb&logo=github)](https://github.com/Dabrogost/Phantom-Proxy/releases/latest)
   [![Stars](https://img.shields.io/github/stars/Dabrogost/Phantom-Proxy?color=1f6feb&logo=github)](https://github.com/Dabrogost/Phantom-Proxy/stargazers)
   [![Issues](https://img.shields.io/github/issues/Dabrogost/Phantom-Proxy?color=1f6feb&logo=github)](https://github.com/Dabrogost/Phantom-Proxy/issues)
   [![Downloads](https://img.shields.io/github/downloads/Dabrogost/Phantom-Proxy/total?color=1f6feb&logo=github)](https://github.com/Dabrogost/Phantom-Proxy/releases)
 
+* **[Twitch-Scripts](https://github.com/Dabrogost/Twitch-Scripts)**
+  Experimental Twitch Ad-Blocking script for uBlock.
+
+
+  [![Stars](https://img.shields.io/github/stars/Dabrogost/Twitch-Scripts?color=1f6feb&logo=github)](https://github.com/Dabrogost/Twitch-Scripts/stargazers)
+  [![Issues](https://img.shields.io/github/issues/Dabrogost/Twitch-Scripts?color=1f6feb&logo=github)](https://github.com/Dabrogost/Twitch-Scripts/issues)
+
 * **[Spotify-Scripts](https://github.com/Dabrogost/Spotify-Scripts)**  
-  Experimental Spotify ad-blocking scripts for Chroma and uBlock.  
+  Experimental Spotify ad-blocking scripts for Chroma and uBlock.
+
   [![Stars](https://img.shields.io/github/stars/Dabrogost/Spotify-Scripts?color=1f6feb&logo=github)](https://github.com/Dabrogost/Spotify-Scripts/stargazers)
   [![Issues](https://img.shields.io/github/issues/Dabrogost/Spotify-Scripts?color=1f6feb&logo=github)](https://github.com/Dabrogost/Spotify-Scripts/issues)
 
 * **[fanboy-annoyance-mirror](https://github.com/Dabrogost/fanboy-annoyance-mirror)**  
   Automated mirror of Fanboy's Annoyance List (uBO), built from official EasyList sources.  
+
   [![Stars](https://img.shields.io/github/stars/Dabrogost/fanboy-annoyance-mirror?color=1f6feb&logo=github)](https://github.com/Dabrogost/fanboy-annoyance-mirror/stargazers)
   [![Issues](https://img.shields.io/github/issues/Dabrogost/fanboy-annoyance-mirror?color=1f6feb&logo=github)](https://github.com/Dabrogost/fanboy-annoyance-mirror/issues)
 

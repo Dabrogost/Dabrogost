@@ -41,6 +41,13 @@
   [![Issues](https://img.shields.io/github/issues/Dabrogost/Phantom-Proxy?color=1f6feb&logo=github)](https://github.com/Dabrogost/Phantom-Proxy/issues)
   [![Downloads](https://img.shields.io/github/downloads/Dabrogost/Phantom-Proxy/total?color=1f6feb&logo=github)](https://github.com/Dabrogost/Phantom-Proxy/releases)
 
+* **[TubeFrame](https://github.com/Dabrogost/TubeFrame)**  
+  Manifest V3 extension, uBlock Origin scriptlet, and standalone Userscript restoring YouTube's classic embedded player UI, direct top-frame `/embed/*` playback, and embed-restricted video recovery.  
+  [![Latest Release](https://img.shields.io/github/v/release/Dabrogost/TubeFrame?color=1f6feb&logo=github)](https://github.com/Dabrogost/TubeFrame/releases/latest)
+  [![Stars](https://img.shields.io/github/stars/Dabrogost/TubeFrame?color=1f6feb&logo=github)](https://github.com/Dabrogost/TubeFrame/stargazers)
+  [![Issues](https://img.shields.io/github/issues/Dabrogost/TubeFrame?color=1f6feb&logo=github)](https://github.com/Dabrogost/TubeFrame/issues)
+  [![Downloads](https://img.shields.io/github/downloads/Dabrogost/TubeFrame/total?color=1f6feb&logo=github)](https://github.com/Dabrogost/TubeFrame/releases)
+
 * **[Twitch-Scripts](https://github.com/Dabrogost/Twitch-Scripts)**<br>
   Experimental Twitch Ad-Blocking script for uBlock.
 
